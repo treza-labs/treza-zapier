@@ -116,7 +116,7 @@ export async function startMock(): Promise<Mock> {
 		get_credit_balance: () => ({ balanceUsd: mock.balanceUsd }),
 		get_node_type: (a) =>
 			a.type === 'video-gen'
-				? { type: 'video-gen', models: [{ id: 'google/veo-3.1-lite', name: 'Google: Veo 3.1 Lite', usdPerSecond: 0.112 }, { id: 'kwaivgi/kling-v3.0-std', name: 'Kling: Video v3.0 Standard', usdPerSecond: 0.176 }] }
+				? { type: 'video-gen', models: [{ id: 'google/veo-3.1-lite', name: 'Google: Veo 3.1 Lite', usdPerSecond: 0.112 }, { id: 'google/veo-3.1-fast', name: 'Google: Veo 3.1 Fast', usdPerSecond: 0.14 }] }
 				: { type: a.type, models: [{ id: 'google/gemini-2.5-flash-image', name: 'Google: Nano Banana' }] },
 		make_video: (a) => {
 			const durationSec = a.durationSec ?? 4;
